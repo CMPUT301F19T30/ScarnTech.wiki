@@ -2,7 +2,7 @@
 
 ## Open source License:
 
-###Project Breakdown:
+### Project Breakdown:
 The design provided by the customer has been broken down into four epics as follows:
 
 Epic #1: A user will be able to create a "Post" which will be displayed on the app as a list

@@ -1,6 +1,5 @@
 # Welcome to the ScarnTech wiki!
-
-## Open source License:
+### Open source License:
 
 ### Project Breakdown:
 The design provided by the customer has been broken down into four epics as follows:

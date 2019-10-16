@@ -1,8 +1,8 @@
-# Welcome to the ScarnTech wiki!
+# Welcome to the ScarnTech wiki!#
 
-## Open source License:
+## Open source License:##
 
-###Project Breakdown:
+###Project Breakdown:###
 The design provided by the customer has been broken down into four epics as follows:
 
 Epic #1: A user will be able to create a "Post" which will be displayed on the app as a list
@@ -29,5 +29,5 @@ Possible accessories:
  - 
  - 
 
-### Glossary:
+### Glossary:###
 Post: A post consists of a mood, a time and date stamp, as well as the possibility of a location.

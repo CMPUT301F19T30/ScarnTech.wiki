@@ -18,7 +18,7 @@ The design provided by the customer has been broken down into four epics and the
 * Risk: Medium Risk
 
 **User Story #1C**
-- [ ] Implement FireStone database to the list
+- [ ] Implement FireStore database to the list
 - [ ] Have sub categories for mood, date, time in database
 - [ ] Implement deletion from both list and database
 * Rationale: Further customize the list and set the base for expanding to multiple users.
@@ -49,7 +49,7 @@ The design provided by the customer has been broken down into four epics and the
 ## Epic #3: A user will be able to find, and request to see another users posts
  **User Story #3A**
 - [ ] Create a custom username which may access there list of moods
-- [ ] Tie this username to there corresponding data saved in FireStone
+- [ ] Tie this username to there corresponding data saved in FireStore
 * Rationale: Create the notion of a unique "User" with a username tied to the corresponding database from which will be able to later find other users. Critical to the usage of the app on multiple devices.
 * Story Point: 2.5
 * Risk: High Risk

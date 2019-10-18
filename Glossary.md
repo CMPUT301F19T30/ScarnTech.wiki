@@ -5,7 +5,7 @@ Mood
   - Similar to a tweet or a post, a mood is a time and date stamped event in which a user can specify an emotional state, a reason (optional), and a social situation (optional).
 
 Mood History
-  - A collection of a users Moods throughout time.
+  - A collection of a users Moods throughout their use of the app.
 
 Emotional State
   - One of many pre-made emotions that a user can post with. Is linked to an emoticon and a colour.

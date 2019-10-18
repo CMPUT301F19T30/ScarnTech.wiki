@@ -1,15 +1,11 @@
 ## Welcome to the ScarnTech wiki!
 **Open source License:** MIT
 
-### Appendix:
+## Appendix:
 
-* Backlog
- - Epic #1
- - Epic #2
- - Epic #3
- - Epic #4
+* [Backlog](https://github.com/CMPUT301F19T30/ScarnTech/wiki/Backlog)
 
-* Glossary
+* [Glossary](https://github.com/CMPUT301F19T30/ScarnTech/wiki/Glossary)
 
 * Object Orientated Design (UML)
 

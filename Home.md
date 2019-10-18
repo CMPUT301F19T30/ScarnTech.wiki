@@ -7,8 +7,10 @@
 
 * [Glossary](https://github.com/CMPUT301F19T30/ScarnTech/wiki/Glossary)
 
-* Object Orientated Design (UML)
+* [Object Orientated Analysis (UML)](https://github.com/CMPUT301F19T30/ScarnTech/wiki/Object-Orientated-Analysis)
 
-* Storyboard
+* [Storyboard](https://github.com/CMPUT301F19T30/ScarnTech/wiki/Storyboard)
 
-* User Interface Design 
+* [User Interface Design](https://github.com/CMPUT301F19T30/ScarnTech/wiki/User-Interface-Design)
+
+* [Progress](https://github.com/CMPUT301F19T30/ScarnTech/wiki/Progress)

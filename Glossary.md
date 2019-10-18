@@ -1,14 +1,14 @@
 User
-  - a person using the app, they could be registered or not
+  - A person using the app, they could be registered or not
 
 Mood
-  - similar to a tweet or a post, a mood is a time and date stamped event in which a user can specify an emotional state, a reason, and a social situation
+  - Similar to a tweet or a post, a mood is a time and date stamped event in which a user can specify an emotional state, a reason (optional), and a social situation (optional).
 
 Emotional State
-  - one of many pre-made emotions that a user can post with. is linked to an emoticon.
+  - One of many pre-made emotions that a user can post with. Is linked to an emoticon and a colour.
 
 Social Situation
-  - the people that a user is with when they post a mood. can be 0, 1, or many.
+  - The number of people that a user is with when they post a mood. Can be 0, 1, or many.
 
 ### References:
  - https://twitter.com/?lang=en (Twitter)

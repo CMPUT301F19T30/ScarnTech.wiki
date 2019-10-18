@@ -10,6 +10,9 @@ Emotional State
 Social Situation
   - The number of people that a user is with when they post a mood. Can be 0, 1, or many.
 
+Friends
+- Users who have an expressed interest of interacting with one another within the application.
+
 ### References:
  - https://twitter.com/?lang=en (Twitter)
  - https://www.instagram.com/?hl=en (Instagram)

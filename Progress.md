@@ -5,3 +5,4 @@
 * Created Wiki
 * Reflected Backlog, UML, Storyboard, and U.I in Wiki
 * Added terminology to the glossary for these additions
+* Added sprints in wiki & added further detailed references

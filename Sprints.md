@@ -3,9 +3,8 @@ Here we will organize our weekly sprints, including:
   - Checklist which breaks down each members responsibilities
 
 ### Sprint #1:
-* [ ] Responsibility 1
-* [ ] Responsibility 2
-* [ ] Responsibility 3
+* [ ] Database authentication / security
+* [ ] Basic login
 
 ### Sprint #2:
 

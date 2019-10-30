@@ -38,9 +38,12 @@
 
 ### References:
  - https://twitter.com/?lang=en (Twitter)
+![](https://imgur.com/ykpBk9u)
  - https://www.instagram.com/?hl=en (Instagram)
+![](https://imgur.com/jUWb2Nk)
  - https://aboutme.google.com/u/0/?referer=gplus (Google +)
  - https://www.tumblr.com/ (Tumblr)
+![](https://imgur.com/phxpOJA)
 
 ### LICENSE INFORMATION
 

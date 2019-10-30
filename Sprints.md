@@ -3,9 +3,9 @@ Here we will organize our weekly sprints, including:
   - Checklist which breaks down each members responsibilities
 
 ### Sprint #1:
-* [ ] unchecked # [checkbox:unchecked]
-* [x] checked   # [checkbox:checked]
-* [X] checked   # [checkbox:checked]
+* [ ] Responsibility 1
+* [ ] Responsibility 2
+* [ ] Responsibility 3
 
 ### Sprint #2:
 

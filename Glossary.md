@@ -38,10 +38,13 @@
 
 ### References:
  - https://twitter.com/?lang=en (Twitter)
-![](https://imgur.com/ykpBk9u)
+![](https://i.imgur.com/ykpBk9u.jpg)
+
  - https://www.instagram.com/?hl=en (Instagram)
-![](https://imgur.com/jUWb2Nk)
+![](https://imgur.com/TDS4AJx)
+
  - https://aboutme.google.com/u/0/?referer=gplus (Google +)
+
  - https://www.tumblr.com/ (Tumblr)
 ![](https://imgur.com/phxpOJA)
 

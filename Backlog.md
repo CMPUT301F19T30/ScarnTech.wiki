@@ -25,14 +25,7 @@ The design provided by the customer has been broken down into four epics and the
 * Story Point: 2
 * Risk: High Risk
 
-## Epic #1: A user will be able to create a "Post" which will be displayed on the app as a list
-**User Story #1A**
-- [ ] Design a basic UI that displays the user's input as a list
-* Rationale: Fundamental starting block to provide with a basic interface which will be customized as requested.
-* Story Point: 3
-* Risk: High Risk
-
-## Epic #2: A user will be able to track the posts made via mood or location
+## Epic #2: A user will be able to sign in and link account to firebase
 **User Story #2A**
 - [ ] Link project to FireBase
 - [ ] Create U.I. for login/ User creation

@@ -9,6 +9,7 @@ Here we will organize our weekly sprints, including:
 * [ ] U.I. for creating a post
 * [x] Connecting project to Firebase
 * [x] Creating skeleton of all classes to be used
+* [x] Update backlog to account for new changes
 
 ### Sprint #2:
 * [ ] U.I. for creating a new account
@@ -19,5 +20,7 @@ Here we will organize our weekly sprints, including:
 * [ ] Database authentication / security on App side 
 * [ ] Login & User Creation Conditionals (User name exists, bad password, ect.)
 * [ ] Junit testing for all classes
+* [ ] Update UML
+* [ ] Update Storyboard Sequence and Interface Mockups
 
 ### Sprint #3:

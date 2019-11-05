@@ -4,8 +4,9 @@ Here we will organize our weekly sprints, including:
 
 ### Sprint #1:
 * [ ] Database authentication / security
-* [ ] Basic login
-* [ ] User interface design for login
+       - login
+* [] User class structure
+* [] Mood class structure
 
 ### Sprint #2:
 

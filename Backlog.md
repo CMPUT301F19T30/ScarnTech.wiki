@@ -41,14 +41,15 @@ The design provided by the customer has been broken down into four epics and the
 * Story Point: 1.5
 * Risk: Medium Risk
 
-**User Story #3B**
+## Epic #3: A user will be able to create a "Post" which will be displayed on the app as a list
+**User Story #3A**
 - [ ] Create interface to display map
 - [ ] Pass the input location to the map to display coordinate
 * Rationale: Start building on location functionality leading up to multiple users
 * Story Point: 4
 * Risk: High Risk
 
-**User Story #3C**
+**User Story #3B**
 - [ ] Associate the current user mood to a location and reflect this on the map
 * Rationale: Adding the tracking of mood by location as another simple deliverable
 * Story Point: 1.5

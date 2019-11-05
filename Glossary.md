@@ -37,6 +37,9 @@
 
 
 ### References:
+ - Data Structure references:
+   - https://firebase.googleblog.com/2015/10/client-side-fan-out-for-data-consistency_73.html?m=1
+
  - https://twitter.com/?lang=en (Twitter)
 ![](https://i.imgur.com/ykpBk9u.jpg)
 

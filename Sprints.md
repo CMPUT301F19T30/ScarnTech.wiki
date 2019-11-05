@@ -16,9 +16,8 @@ Here we will organize our weekly sprints, including:
 * [x] User class structure
 * [x] Mood class structure
 * [ ] Database authentication / security on Firebase side
-* [ ] Database authentication / security on App side
-       - Login
-       - Conditionals on creating a new user (Bad password, existing user name, ect.)
+* [ ] Database authentication / security on App side 
+* [ ] Login & User Creation Conditionals (User name exists, bad password, ect.)
 * [ ] Junit testing for all classes
 
 ### Sprint #3:

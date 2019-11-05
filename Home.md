@@ -11,6 +11,8 @@
 
 * [Storyboard](https://github.com/CMPUT301F19T30/ScarnTech/wiki/Storyboard)
 
+* [Sprints](https://github.com/CMPUT301F19T30/ScarnTech/wiki/Sprints)
+
 * [User Interface Design](https://github.com/CMPUT301F19T30/ScarnTech/wiki/User-Interface-Design)
 
 * [Progress](https://github.com/CMPUT301F19T30/ScarnTech/wiki/Progress)

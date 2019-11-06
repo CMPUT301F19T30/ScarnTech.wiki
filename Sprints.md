@@ -23,5 +23,7 @@ Here we will organize our weekly sprints, including:
 * [ ] Junit testing for all classes
 * [ ] Update UML
 * [ ] Update Storyboard Sequence and Interface Mockups
+* [ ] User deletion method of a post (Currently at long hold on item)
+* [ ] UI to see full mood/ location from a post on click
 
 ### Sprint #3:

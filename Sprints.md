@@ -19,6 +19,7 @@ Here we will organize our weekly sprints, including:
 * [ ] Database authentication / security on Firebase side
 * [ ] Database authentication / security on App side 
 * [ ] Login & User Creation Conditionals (User name exists, bad password, ect.)
+* [ ] Create list of emotional states as well as associate emoticons and color
 * [ ] Junit testing for all classes
 * [ ] Update UML
 * [ ] Update Storyboard Sequence and Interface Mockups

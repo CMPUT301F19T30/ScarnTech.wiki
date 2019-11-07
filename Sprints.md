@@ -12,6 +12,7 @@ Here we will organize our weekly sprints, including:
 * [x] Update backlog to account for new changes
 
 ### Sprint #2:
+* [ ] Javadoc each class w/ short explanation and current functionality
 * [x] User class structure
 * [x] Mood class structure
 * [ ] Database authentication / security on Firebase side

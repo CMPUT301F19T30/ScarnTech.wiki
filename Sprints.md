@@ -43,6 +43,7 @@ Moving forward to Sprint #3
 * [ ] Settings for user to choose display name as "Username" or personal name
 
 ### Sprint #4:
+* [ ] Security rules for data requests on FireBase
 * [ ] User searching based on unique Id or email
 * [ ] U.I. to search a friend and drop down list of search results
 * [ ] Sending a "friend request" through the app

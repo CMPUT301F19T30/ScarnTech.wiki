@@ -42,9 +42,10 @@
 * **Sender:** A user who has send a request to see another users posts
 
 ### References:
- - Data Structure references:
+**Data Structure references:**
    - https://firebase.googleblog.com/2015/10/client-side-fan-out-for-data-consistency_73.html?m=1
 
+**Social Media Platforms:**
  - https://twitter.com/?lang=en (Twitter)
 ![](https://i.imgur.com/ykpBk9u.jpg)
 
@@ -56,6 +57,8 @@
  - https://www.tumblr.com/ (Tumblr)
 ![](https://i.imgur.com/phxpOJA.jpg)
 
+**A successful Git branching model:**
+https://nvie.com/posts/a-successful-git-branching-model/
 ### LICENSE INFORMATION
 
 MIT License

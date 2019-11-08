@@ -32,3 +32,5 @@ Here we will organize our weekly sprints, including:
 * [ ] Adding image functionality
 * [ ] Implementation of class user with making posts
 * [ ] Adding user tag to post (leading to adding friends)
+* [ ] Fragment for short click to show more information about a post
+* [ ] Activity for long click to show more information about a post and possibly delete own posts + gps

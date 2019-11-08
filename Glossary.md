@@ -35,6 +35,11 @@
 
 * **Social Situation:** The number of people that a user is with when they post a mood. Can be 0, 1, or many.
 
+* **Friends Request:** A one way transaction to see a users posts, note this does not allow the "added" user to see the "senders posts.
+
+* **Added:** The user who now shares their posts with the sender, but has no access to the "senders" posts
+
+* **Sender:** A user who has send a request to see another users posts
 
 ### References:
  - Data Structure references:

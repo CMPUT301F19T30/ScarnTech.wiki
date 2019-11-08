@@ -3,14 +3,14 @@ The design provided by the customer has been broken down into four epics and the
 
 ## Epic #1: A user will be able to create a "Post" which will be displayed on the app as a list
 **User Story #1A**
-- [ ] Design a basic UI that displays the user's input as a list
+- [x] Design a basic UI that displays the user's input as a list
 * Rationale: Fundamental starting block to provide with a basic interface which will be customized as requested.
 * Story Point: 3
 * Risk: High Risk
 
 **User Story #1B**
-- [ ] Add a mood to the user post
-- [ ] Add a date and time stamp to each post
+- [x] Add a mood to the user post
+- [x] Add a date and time stamp to each post
 - [ ] Add a location input which is optional
 - [ ] Display list in reverse chronological order 
 * Rationale: Start focusing on easy deliverable's to customer to maintain constant feedback.
@@ -18,8 +18,8 @@ The design provided by the customer has been broken down into four epics and the
 * Risk: Medium Risk
 
 **User Story #1C**
-- [ ] Implement FireStore database to the list
-- [ ] Have sub categories for mood, date, time in database
+- [x] Implement FireStore database to the list
+- [x] Have sub categories for the properties of Mood and User
 - [ ] Implement deletion from both list and database
 * Rationale: Further customize the list and set the base for expanding to multiple users.
 * Story Point: 2
@@ -27,16 +27,17 @@ The design provided by the customer has been broken down into four epics and the
 
 ## Epic #2: A user will be able to sign in and link account to firebase
 **User Story #2A**
-- [ ] Link project to FireBase
-- [ ] Create U.I. for login/ User creation
+- [x] Link project to FireBase
+- [x] Create U.I. for login/ User creation
 * Rationale: Starting point for data base usage where a user a user will be created and saved on the database.
 * Story Point: 1.5
 * Risk: Medium Risk
 
 **User Story #2B**
-- [ ] Work on user authentication on FireBase side to allow the project to be taken off "public" mode
-- [ ] Work on user authentication on App side
-- [ ] Conditionals to creating a new user / incorrect login
+- [x] Work on user authentication on FireBase side to allow the project to be taken off "public" mode
+- [x] Work on user authentication on App side
+- [x] Conditionals to creating a new user / incorrect login
+- [ ] Security rules on Firebse
 * Rationale: Starting point for data base usage where a user a user will be created and saved on the database.
 * Story Point: 1.5
 * Risk: Medium Risk
@@ -57,15 +58,15 @@ The design provided by the customer has been broken down into four epics and the
 
 ## Epic #4: A user will be able to find, and request to see another users posts
  **User Story #4A**
-- [ ] Create a custom username which may access there list of moods
-- [ ] Tie this username to there corresponding data saved in FireStore
+- [x] Create a custom username which may access there list of moods
+- [x] Tie this username to there corresponding data saved in FireStore
 * Rationale: Create the notion of a unique "User" with a username tied to the corresponding database from which will be able to later find other users. Critical to the usage of the app on multiple devices.
 * Story Point: 2.5
 * Risk: High Risk
 
  **User Story #4B**
-- [ ] Create a new data set that is stored in the database that has record of all unique users and there corresponding posts. 
-- [ ] Modify the existing interface to allow search for a unique user in this new set.
+- [x] Create a new data set that is stored in the database that has record of all unique users and there corresponding posts. 
+- [] Modify the existing interface to allow search for a unique user in this new set.
 - [ ] Create a fragment to send a "request" to said user (Just the layout, no actual implementation )
 * Rationale: Allow search for other users and a fragment that will later allow the "user" to request and receive access
 * Story Point: 2

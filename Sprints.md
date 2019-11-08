@@ -42,6 +42,8 @@ Moving forward to Sprint #3
 * [ ] User deletion method of a post (Currently at long hold on item)
 * [ ] Settings for user to choose display name as "Username" or personal name
 
+* [ ] BUG TO FIX: after logging out, the back button will log back in. 
+
 ### Sprint #4:
 * [ ] Security rules for data requests on FireBase
 * [ ] User searching based on unique Id or email

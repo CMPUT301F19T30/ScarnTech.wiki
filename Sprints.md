@@ -12,25 +12,39 @@ Here we will organize our weekly sprints, including:
 * [x] Update backlog to account for new changes
 
 ### Sprint #2:
-* [ ] Javadoc each class w/ short explanation and current functionality
-* [ ] Add more inputs to create new account activity for authentication 
+* [ ] Javadoc each class w/ short explanation and current functionality (70% Done)
+* [ ] Create list of emotional states as well as associate emoticons and color (Had working but removed temporarily)
+* [ ] Update Storyboard Sequence and Interface Mockups (Waiting to finalize all U.I before updating)
+* [x] Add more inputs to create new account activity for authentication 
 * [x] User class structure
 * [x] Mood class structure
-* [ ] Database authentication / security on Firebase side
-* [ ] Database authentication / security on App side 
-* [ ] Login & User Creation Conditionals (User name exists, bad password, ect.)
-* [ ] Create list of emotional states as well as associate emoticons and color
+* [x] Database authentication / security on Firebase side
+* [x] Database authentication / security on App side 
+* [x] Login & User Creation Conditionals (User name exists, bad password, ect.)
+* [x] Implementation of class user with making posts
+* [x] Adding user tag to post (leading to adding friends)
 * [x] Junit testing for all classes
-* [ ] Update UML
-* [ ] Update Storyboard Sequence and Interface Mockups
-* [ ] User deletion method of a post (Currently at long hold on item)
+* [x] Update UML
+* [x] Updated file structure, renamed classes, methods, variables as well as reconstructed code
 
 ### Sprint #3:
+From Sprint #2
+* [ ] Javadoc each class w/ short explanation and current functionality (70% Done)
+* [ ] Add more inputs to create new account activity for authentication 
+* [ ] Create list of emotional states as well as associate emoticons and color (Had working but removed temporarily)
+
+Moving forward to Sprint #3
 * [ ] UI to see full mood/ location from a post on click
-* [ ] Settings for user to choose display name as "Username" or personal name
 * [ ] Adding Location functionality
 * [ ] Adding image functionality
-* [ ] Implementation of class user with making posts
-* [ ] Adding user tag to post (leading to adding friends)
 * [ ] Fragment for short click to show more information about a post
 * [ ] Activity for long click to show more information about a post and possibly delete own posts + gps
+* [ ] User deletion method of a post (Currently at long hold on item)
+* [ ] Settings for user to choose display name as "Username" or personal name
+
+### Sprint #4:
+* [ ] User searching based on unique Id or email
+* [ ] U.I. to search a friend and drop down list of search results
+* [ ] Sending a "friend request" through the app
+* [ ] Firebase side of sending a "friend request"
+* [ ] U.I. to send / receive a friend request

@@ -16,3 +16,5 @@
 * [User Interface Design](https://github.com/CMPUT301F19T30/ScarnTech/wiki/User-Interface-Design)
 
 * [Progress](https://github.com/CMPUT301F19T30/ScarnTech/wiki/Progress)
+
+* [User Stories](https://github.com/CMPUT301F19T30/ScarnTech/wiki/User-Stories)

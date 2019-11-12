@@ -14,7 +14,7 @@ Here we will organize our weekly sprints, including:
 ### Sprint #2:
 * [ ] Javadoc each class w/ short explanation and current functionality (70% Done)
 * [ ] Create list of emotional states as well as associate emoticons and color (Had working but removed temporarily)
-* [ ] Update Storyboard Sequence and Interface Mockups (Waiting to finalize all U.I before updating)
+* [x] Update Storyboard Sequence and Interface Mockups (Waiting to finalize all U.I before updating)
 * [x] Add more inputs to create new account activity for authentication 
 * [x] User class structure
 * [x] Mood class structure
@@ -30,8 +30,12 @@ Here we will organize our weekly sprints, including:
 ### Sprint #3:
 From Sprint #2
 * [ ] Javadoc each class w/ short explanation and current functionality (70% Done)
-* [ ] Add more inputs to create new account activity for authentication 
+* [x] Add more inputs to create new account activity for authentication 
 * [ ] Create list of emotional states as well as associate emoticons and color (Had working but removed temporarily)
+* [ ] Select time when creating a "post"
+* [ ] Google verification
+* [ ] Two part verification to see a user post
+* [x] Kill activities through app flow
 
 Moving forward to Sprint #3
 * [ ] UI to see full mood/ location from a post on click
@@ -41,8 +45,8 @@ Moving forward to Sprint #3
 * [ ] Activity for long click to show more information about a post and possibly delete own posts + gps
 * [ ] User deletion method of a post (Currently at long hold on item)
 * [ ] Settings for user to choose display name as "Username" or personal name
+* [x] BUG TO FIX: after logging out, the back button will log back in. 
 
-* [ ] BUG TO FIX: after logging out, the back button will log back in. 
 
 ### Sprint #4:
 * [ ] Security rules for data requests on FireBase

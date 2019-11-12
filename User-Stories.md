@@ -29,7 +29,7 @@
 ## Profile
 
 **US 03.01.01**
- * [x] As a user, I want a profile with a unique username.
+ * [ ] As a user, I want a profile with a unique username.
 
 ## Mood History
 

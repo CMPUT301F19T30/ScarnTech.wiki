@@ -13,7 +13,7 @@ Here we will organize our weekly sprints, including:
 
 ### Sprint #2:
 * [ ] Javadoc each class w/ short explanation and current functionality (70% Done)
-* [ ] Create list of emotional states as well as associate emoticons and color (Had working but removed temporarily)
+* [x] Create list of emotional states as well as associate emoticons and color (Had working but removed temporarily)
 * [x] Update Storyboard Sequence and Interface Mockups (Waiting to finalize all U.I before updating)
 * [x] Add more inputs to create new account activity for authentication 
 * [x] User class structure
@@ -31,27 +31,26 @@ Here we will organize our weekly sprints, including:
 From Sprint #2
 * [ ] Javadoc each class w/ short explanation and current functionality (70% Done)
 * [x] Add more inputs to create new account activity for authentication 
-* [ ] Create list of emotional states as well as associate emoticons and color (Had working but removed temporarily)
-* [ ] Select time when creating a "post"
+* [x] Create list of emotional states as well as associate emoticons and color (Had working but removed temporarily)
+* [x] Select time when creating a "post"
 * [ ] Google verification
 * [ ] Two part verification to see a user post
 * [x] Kill activities through app flow
 
 Moving forward to Sprint #3
-* [ ] UI to see full mood/ location from a post on click
-* [ ] Adding Location functionality
+* [x] UI to see full mood/ location from a post on click
+* [x] Adding Location functionality
 * [ ] Adding image functionality
-* [ ] Fragment for short click to show more information about a post
-* [ ] Activity for long click to show more information about a post and possibly delete own posts + gps
-* [ ] User deletion method of a post (Currently at long hold on item)
+* [x] Fragment for long click to show more information or edit/delete depending on if its a personal or other user post
+* [x] User deletion method of a post (Only there own posts under edit section on long click)
 * [ ] Settings for user to choose display name as "Username" or personal name
 * [x] BUG TO FIX: after logging out, the back button will log back in. 
 
 
 ### Sprint #4:
 * [ ] Security rules for data requests on FireBase
-* [ ] User searching based on unique Id or email
-* [ ] U.I. to search a friend and drop down list of search results
+* [x] User searching based on unique Id or email (Not sure about email)
+* [x] U.I. to search a friend and drop down list of search results
 * [ ] Sending a "friend request" through the app
 * [ ] Firebase side of sending a "friend request"
 * [ ] U.I. to send / receive a friend request

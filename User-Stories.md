@@ -1,16 +1,16 @@
 ## Moods
 
 **US 01.01.01**
- * [ ] As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.
+ * [x] As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.
 
 **US 01.02.01**
- * [ ] As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
+ * [x] As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
 
 **US 01.03.01**
- * [ ] As a participant, I want to view a given mood event and all its available details.
+ * [x] As a participant, I want to view a given mood event and all its available details.
 
 **US 01.04.01**
- * [ ] As a participant, I want to edit the details of a given mood event of mine.
+ * [x] As a participant, I want to edit the details of a given mood event of mine.
 
 **US 01.05.01**
  * [x] As a participant, I want to delete a given mood event of mine.
@@ -18,18 +18,18 @@
 ## Other Mood Details
 
 **US 02.01.01**
- * [ ] As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
+ * [x] As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
 
 **US 02.02.01**
  * [ ] As a participant, I want to express the reason why for a mood event using a photograph.
 
 **US 02.03.01**
- * [ ] As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
+ * [x] As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
 
 ## Profile
 
 **US 03.01.01**
- * [ ] As a user, I want a profile with a unique username.
+ * [x] As a user, I want a profile with a unique username.
 
 ## Mood History
 
@@ -53,10 +53,10 @@
 ## Geolocation and Maps
 
 **US 06.01.01**
- * [ ] As a participant, I want to optionally attach my current location to a mood event.
+ * [x] As a participant, I want to optionally attach my current location to a mood event.
 
 **US 06.02.01**
- * [ ] As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations).
+ * [x] As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations).
 
 **US 06.03.01**
  * [ ] As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).

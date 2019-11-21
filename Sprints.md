@@ -46,11 +46,21 @@ Moving forward to Sprint #3
 * [ ] Settings for user to choose display name as "Username" or personal name
 * [x] BUG TO FIX: after logging out, the back button will log back in. 
 
+### Sprint #4
+From Sprint #3:
+* [ ] Adding image functionality
+* [ ] No location on initial use of app
+* [ ] Settings for user to choose display name as "Username" or personal name
+* [ ] Google verification
+* [ ] Two part verification to see a user post
+* [ ] Filter my mood history list to show only mood events with a particular emotional state.
 
-### Sprint #4:
-* [ ] Security rules for data requests on FireBase
-* [x] User searching based on unique Id or email (Not sure about email)
-* [x] U.I. to search a friend and drop down list of search results
+Moving Forward to Sprint #4:
 * [ ] Sending a "friend request" through the app
 * [ ] Firebase side of sending a "friend request"
 * [ ] U.I. to send / receive a friend request
+
+### Sprint #5:
+* [ ] Javadoc each class w/ short explanation and current functionality (70% Done)
+* [ ] Security rules for data requests on FireBase
+* [ ] Settings for user to choose display name as "Username" or personal name

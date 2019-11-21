@@ -51,16 +51,32 @@ From Sprint #3:
 * [ ] Adding image functionality
 * [ ] No location on initial use of app
 * [ ] Settings for user to choose display name as "Username" or personal name
-* [ ] Google verification
-* [ ] Two part verification to see a user post
+* [x] Google verification
 * [ ] Filter my mood history list to show only mood events with a particular emotional state.
+* [ ] Adding username to each post
 
 Moving Forward to Sprint #4:
 * [ ] Sending a "friend request" through the app
 * [ ] Firebase side of sending a "friend request"
 * [ ] U.I. to send / receive a friend request
+* [ ] Two part verification to see a user post
 
 ### Sprint #5:
-* [ ] Javadoc each class w/ short explanation and current functionality (70% Done)
+* [ ] Javadoc each class w/ short explanation + Junit
+* [ ] Updating Backlog
+* [ ] Updating Glossary
+* [ ] Updating UML
+* [ ] Updating Progress
+* [ ] Updating Sprints
+* [ ] Updating Storyboard
+* [ ] Updating User Interface Design
+* [ ] Updating User Stories
+* [ ] Planning presentation
+
+### Extra:
+* [ ] Fitting posts to screen perfectly
+* [ ] Adding tab for notifications (Search / Notifications)
 * [ ] Security rules for data requests on FireBase
 * [ ] Settings for user to choose display name as "Username" or personal name
+* [ ] Draw custom emoji's
+* [ ] Allowing user to create there own emotional state

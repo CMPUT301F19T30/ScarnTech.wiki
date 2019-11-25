@@ -21,7 +21,7 @@
  * [x] As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
 
 **US 02.02.01**
- * [ ] As a participant, I want to express the reason why for a mood event using a photograph.
+ * [X] As a participant, I want to express the reason why for a mood event using a photograph.
 
 **US 02.03.01**
  * [x] As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.

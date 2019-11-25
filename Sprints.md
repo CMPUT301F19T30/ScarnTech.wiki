@@ -48,12 +48,16 @@ Moving forward to Sprint #3
 
 ### Sprint #4
 From Sprint #3:
-* [ ] Adding image functionality
+* [X] Adding image functionality 
+   - Creating multiple posts quickly makes it think some have pictures
+   - Exiting camera or gallery crashes app (catch something on camera exit?)
+   - Permissions on Camera
 * [ ] No location on initial use of app
-* [ ] Settings for user to choose display name as "Username" or personal name
-* [x] Google verification
+* [ ] Google verification
 * [ ] Filter my mood history list to show only mood events with a particular emotional state.
-* [ ] Adding username to each post
+* [ ] Adding username to each post (Apply to profile + edit/view frag.)
+* [ ] Add location to mood constructors and clean up (Post, Profile and Home)
+* [ ] Home screen "posts list" not fitting the screen
 
 Moving Forward to Sprint #4:
 * [ ] Sending a "friend request" through the app
@@ -80,3 +84,4 @@ Moving Forward to Sprint #4:
 * [ ] Settings for user to choose display name as "Username" or personal name
 * [ ] Draw custom emoji's
 * [ ] Allowing user to create there own emotional state
+* [ ] Settings for user to choose display name as "Username" or personal name

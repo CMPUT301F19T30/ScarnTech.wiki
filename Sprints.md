@@ -12,7 +12,6 @@ Here we will organize our weekly sprints, including:
 * [x] Update backlog to account for new changes
 
 ### Sprint #2:
-* [ ] Javadoc each class w/ short explanation and current functionality (70% Done)
 * [x] Create list of emotional states as well as associate emoticons and color (Had working but removed temporarily)
 * [x] Update Storyboard Sequence and Interface Mockups (Waiting to finalize all U.I before updating)
 * [x] Add more inputs to create new account activity for authentication 
@@ -29,21 +28,18 @@ Here we will organize our weekly sprints, including:
 
 ### Sprint #3:
 From Sprint #2
-* [ ] Javadoc each class w/ short explanation and current functionality (70% Done)
+* [X] Javadoc each class w/ short explanation and current functionality
 * [x] Add more inputs to create new account activity for authentication 
 * [x] Create list of emotional states as well as associate emoticons and color (Had working but removed temporarily)
 * [x] Select time when creating a "post"
-* [ ] Google verification
-* [ ] Two part verification to see a user post
 * [x] Kill activities through app flow
 
 Moving forward to Sprint #3
 * [x] UI to see full mood/ location from a post on click
 * [x] Adding Location functionality
-* [ ] Adding image functionality
+* [X] Adding image functionality
 * [x] Fragment for long click to show more information or edit/delete depending on if its a personal or other user post
 * [x] User deletion method of a post (Only there own posts under edit section on long click)
-* [ ] Settings for user to choose display name as "Username" or personal name
 * [x] BUG TO FIX: after logging out, the back button will log back in. 
 
 ### Sprint #4
@@ -55,18 +51,24 @@ From Sprint #3:
 * [ ] No location on initial use of app
 * [ ] Google verification
 * [ ] Filter my mood history list to show only mood events with a particular emotional state.
-* [ ] Adding username to each post (Apply to profile + edit/view frag.)
-* [ ] Add location to mood constructors and clean up (Post, Profile and Home)
+* [X] Adding username to each post (Apply to profile + edit/view frag.)
 * [ ] Home screen "posts list" not fitting the screen
 
 Moving Forward to Sprint #4:
 * [ ] Sending a "friend request" through the app
 * [ ] Firebase side of sending a "friend request"
 * [ ] U.I. to send / receive a friend request
-* [ ] Two part verification to see a user post
+* [ ] Filter by who your following (Only most Recent and only on home page)
+* [ ] Filter by Emotional State (Both profile and home)
 
 ### Sprint #5:
-* [ ] Javadoc each class w/ short explanation + Junit
+From Sprint #4:
+* [ ] Updating location in profile (In the edit fragment)
+* [ ] Activity to see a users profile and most recent post (From clicking username on View Fragment)
+
+Moving Forward to Sprint #5:
+* [ ] Javadoc each class w/ short explanation + Junit Test Cases
+* [ ] Tag who did what sprint
 * [ ] Updating Backlog
 * [ ] Updating Glossary
 * [ ] Updating UML
@@ -78,7 +80,9 @@ Moving Forward to Sprint #4:
 * [ ] Planning presentation
 
 ### Extra:
-* [ ] Fitting posts to screen perfectly
+* [ ] Hyperlinking location in a post to the map
+* [ ] Add location to mood constructors and clean up (Post, Profile and Home)
+* [X] Fitting posts to screen perfectly
 * [ ] Adding tab for notifications (Search / Notifications)
 * [ ] Security rules for data requests on FireBase
 * [ ] Settings for user to choose display name as "Username" or personal name

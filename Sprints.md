@@ -65,6 +65,7 @@ Moving Forward to Sprint #4:
 From Sprint #4:
 * [ ] Updating location in profile (In the edit fragment)
 * [ ] Activity to see a users profile and most recent post (From clicking username on View Fragment)
+* [ ] Removing calendar for scrollable and splitting the lower half of Post
 
 Moving Forward to Sprint #5:
 * [ ] Javadoc each class w/ short explanation + Junit Test Cases

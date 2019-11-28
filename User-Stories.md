@@ -37,18 +37,18 @@
  * [x] As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).
 
 **US 04.02.01**
- * [ ] As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
+ * [X] As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
 
 ## Mood Following and Sharing
 
 **US 05.01.01**
- * [ ] As a participant, I want to ask another participant to follow their most recent mood event.
+ * [X] As a participant, I want to ask another participant to follow their most recent mood event.
 
 **US 05.02.01**
- * [ ] As a participant, I want to grant another participant permission to follow my most recent mood event.
+ * [X] As a participant, I want to grant another participant permission to follow my most recent mood event.
 
 **US 05.03.01**
- * [ ] As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
+ * [X] As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
 
 ## Geolocation and Maps
 
@@ -59,4 +59,4 @@
  * [x] As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations).
 
 **US 06.03.01**
- * [ ] As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).
+ * [X] As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).

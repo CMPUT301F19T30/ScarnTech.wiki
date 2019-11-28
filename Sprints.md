@@ -57,22 +57,24 @@ Moving Forward to Sprint #4:
 * [X] Sending a "friend request" through the app
 * [X] Firebase side of sending a "friend request"
 * [X] U.I. to send / receive a friend request
-* [ ] Filter by who your following (Only most Recent and only on home page) 5 A
+* [X] Filter by who your following (Only most Recent and only on home page) 5 A
 * [ ] Filter by Emotional State (Both profile and home) 5 S
-* [ ] Check for unique username as well 3 S
+* [X] Check for unique username as well 3 S
 * [ ] Conditionals for following 3 S
 
 ### Sprint #5:
 From Sprint #4:
-* [ ] Updating location in profile + images(In the edit fragment) 2
-* [ ] Activity to see a users profile and most recent post (From clicking username on View Fragment) J
-* [ ] Removing calendar for scrollable and splitting the lower half of Post (Make all scrollable) 3 J
-* [ ] One pin per person 4 A
+* [X] Fitting posts to screen perfectly
+* [X] Adding tab for notifications (Search / Notifications)
+* [X] Activity to see a users profile and most recent post (From clicking username on View Fragment) J
+* [X] Removing calendar for scrollable and splitting the lower half of Post (Make all scrollable) 3 J
+* [X] One pin per person 4 A
 
 Moving Forward to Sprint #5:
 * [ ] Javadoc each class w/ short explanation (Build on html) 5 J
 * [ ] Junit Test Cases (objects) 5 Z + J
 * [ ] Junit Test Cases (UI Use expresso) 5 J
+* [ ] Fixing Travis
 * [ ] Tag who did what sprint J
 * [ ] Updating Backlog 4 J
 * [ ] Updating Glossary 4 J
@@ -87,10 +89,8 @@ Moving Forward to Sprint #5:
 ### Extra:
 * [ ] Changing fonts and background / styling 3
 * [ ] Hyperlinking location in a post to the map  (to google maps) 3
-* [ ] Add location to mood constructors and clean up (Post, Profile and Home) 1
-* [X] Fitting posts to screen perfectly
-* [X] Adding tab for notifications (Search / Notifications)
 * [ ] Security rules for data requests on FireBase 1
 * [ ] Settings for user to choose display name as "Username" or personal name 1
 * [ ] Draw custom emoji's 1
 * [ ] Allowing user to create there own emotional state 1
+* [ ] Updating location in profile + images(In the edit fragment) 1

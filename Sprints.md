@@ -65,7 +65,7 @@ Moving Forward to Sprint #4:
 ### Sprint #5:
 From Sprint #4:
 * [ ] Updating location in profile + images(In the edit fragment) 2
-* [X] Activity to see a users profile and most recent post (From clicking username on View Fragment)
+* [ ] Activity to see a users profile and most recent post (From clicking username on View Fragment) J
 * [ ] Removing calendar for scrollable and splitting the lower half of Post (Make all scrollable) 3 J
 * [ ] One pin per person 4 A
 

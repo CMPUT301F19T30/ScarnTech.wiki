@@ -48,45 +48,49 @@ From Sprint #3:
    - Creating multiple posts quickly makes it think some have pictures
    - Exiting camera or gallery crashes app (catch something on camera exit?)
    - Permissions on Camera
-* [ ] No location on initial use of app
-* [ ] Google verification
-* [ ] Filter my mood history list to show only mood events with a particular emotional state.
+* [X] No location on initial use of app
+* [ ] Google verification 2 Z
 * [X] Adding username to each post (Apply to profile + edit/view frag.)
-* [ ] Home screen "posts list" not fitting the screen
+* [X] Home screen "posts list" not fitting the screen 
 
 Moving Forward to Sprint #4:
-* [ ] Sending a "friend request" through the app
-* [ ] Firebase side of sending a "friend request"
-* [ ] U.I. to send / receive a friend request
-* [ ] Filter by who your following (Only most Recent and only on home page)
-* [ ] Filter by Emotional State (Both profile and home)
+* [X] Sending a "friend request" through the app
+* [X] Firebase side of sending a "friend request"
+* [X] U.I. to send / receive a friend request
+* [ ] Filter by who your following (Only most Recent and only on home page) 5 A
+* [ ] Filter by Emotional State (Both profile and home) 5 S
+* [ ] Check for unique username as well 3 S
+* [ ] Conditionals for following 3 S
 
 ### Sprint #5:
 From Sprint #4:
-* [ ] Updating location in profile (In the edit fragment)
-* [ ] Activity to see a users profile and most recent post (From clicking username on View Fragment)
-* [ ] Removing calendar for scrollable and splitting the lower half of Post
+* [ ] Updating location in profile + images(In the edit fragment) 2
+* [X] Activity to see a users profile and most recent post (From clicking username on View Fragment)
+* [ ] Removing calendar for scrollable and splitting the lower half of Post (Make all scrollable) 3 J
+* [ ] One pin per person 4 A
 
 Moving Forward to Sprint #5:
-* [ ] Javadoc each class w/ short explanation + Junit Test Cases
-* [ ] Tag who did what sprint
-* [ ] Updating Backlog
-* [ ] Updating Glossary
-* [ ] Updating UML
-* [ ] Updating Progress
-* [ ] Updating Sprints
-* [ ] Updating Storyboard
-* [ ] Updating User Interface Design
-* [ ] Updating User Stories
-* [ ] Planning presentation
+* [ ] Javadoc each class w/ short explanation (Build on html) 5 J
+* [ ] Junit Test Cases (objects) 5 Z + J
+* [ ] Junit Test Cases (UI Use expresso) 5 J
+* [ ] Tag who did what sprint J
+* [ ] Updating Backlog 4 J
+* [ ] Updating Glossary 4 J
+* [ ] Updating UML 4 A
+* [ ] Updating Progress 4 J
+* [ ] Updating Sprints 4 J
+* [ ] Updating Storyboard 4 Z
+* [ ] Updating User Interface Design 4 J + S
+* [ ] Updating User Stories 4 + J
+* [ ] Planning presentation 5 + ALL
 
 ### Extra:
-* [ ] Hyperlinking location in a post to the map
-* [ ] Add location to mood constructors and clean up (Post, Profile and Home)
+* [ ] Changing fonts and background / styling 3
+* [ ] Hyperlinking location in a post to the map  (to google maps) 3
+* [ ] Add location to mood constructors and clean up (Post, Profile and Home) 1
 * [X] Fitting posts to screen perfectly
-* [ ] Adding tab for notifications (Search / Notifications)
-* [ ] Security rules for data requests on FireBase
-* [ ] Settings for user to choose display name as "Username" or personal name
-* [ ] Draw custom emoji's
-* [ ] Allowing user to create there own emotional state
-* [ ] Settings for user to choose display name as "Username" or personal name
+* [X] Adding tab for notifications (Search / Notifications)
+* [ ] Security rules for data requests on FireBase 1
+* [ ] Settings for user to choose display name as "Username" or personal name 1
+* [ ] Draw custom emoji's 1
+* [ ] Allowing user to create there own emotional state 1

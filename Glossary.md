@@ -8,13 +8,13 @@
 
 * **Rationale:** The reasoning behind a user story and its contribution to the project as a whole
 
-* **Story Point:** The weight behind a user story, in other words how long is the tasak at hand and difficulty of the story 
-  - (1 being easy, 3 being moderatly complex and long, 5 being considerably complex and lengthy)
+* **Story Point:** The weight behind a user story, in other words how long is the task at hand and difficulty of the story 
+  - (1 being easy, 3 being moderately complex and long, 5 being considerably complex and lengthy)
 
 * **Risk:** Risk of the user story not being completed or having unexpected results
-  - Low Risk: Failure of implementation is just an accessory or addittion that would only make a small improvement to quality of life and nothing else relies on it
+  - Low Risk: Failure of implementation is just an accessory or addition that would only make a small improvement to quality of life and nothing else relies on it
   - Medium Risk: Failure of implementation may affect other user stories but is not paramount in the construction of the app
-  - High Risk: Failure of implementation will be detremental to most of the project and is a building block from which many functions will derive from
+  - High Risk: Failure of implementation will be detrimental to most of the project and is a building block from which many functions will derive from
 
 * **FireStore:** Online database that will be used to store everything regarding the project that will require a transfer of data
   - (User names, sending requests, saving posts, locations, ect..)
@@ -31,7 +31,7 @@
 
 * **Mood History:** A collection of a users Moods throughout their use of the app.
 
-* **Emotional State:** One of many pre-made emotions that a user can post with. Is linked to an emoticon and a colour.
+* **Emotional State:** One of many pre-made emotions that a user can post with. Is linked to an emoticon and a color.
 
 * **Social Situation:** The number of people that a user is with when they post a mood. Can be 0, 1, or many.
 

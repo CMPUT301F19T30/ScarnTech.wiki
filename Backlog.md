@@ -1,6 +1,8 @@
 **Project Breakdown:**
 The design provided by the customer has been broken down into four epics and there corresponding user stories in the chronological order that they will be followed:
 
+**NOTE: ALL USER STORIES HAVE BEEN COMPLETED AS SEEN IN USER STORIES PAGE**
+
 ## Epic #1: A user will be able to create a "Post" which will be displayed on the app as a list
 **User Story #1A**
 - [x] Design a basic UI that displays the user's input as a list

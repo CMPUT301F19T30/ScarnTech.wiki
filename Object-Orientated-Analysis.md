@@ -2,7 +2,7 @@ Class descriptions can be found in the **glossary**, or in notes provided in the
 
 Latest UML (V3):
 
-![](https://i.imgur.com/vcU0CtM)
+![](https://i.imgur.com/vcU0CtM.png)
 
 (V2):
 
